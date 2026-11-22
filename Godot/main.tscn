@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bblcp55cegb05"]
 
+[ext_resource type="Script" uid="uid://b3ocffraej0gd" path="res://Godot/earth/earthRenderer.gd" id="1_e538f"]
 [ext_resource type="Texture2D" uid="uid://cj2gkvhvbc6dl" path="res://Godot/Textures/world.200401.3x5400x2700.jpg" id="1_jueda"]
 
 [sub_resource type="Environment" id="Environment_glmhx"]
@@ -19,7 +20,11 @@ height = 200.0
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=834170426]
 environment = SubResource("Environment_glmhx")
 
+[node name="Node3D" type="Node3D" parent="." unique_id=1954681646]
+script = ExtResource("1_e538f")
+
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1257202243]
+visible = false
 mesh = SubResource("SphereMesh_glmhx")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=978163522]
