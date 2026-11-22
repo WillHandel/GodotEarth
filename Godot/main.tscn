@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://bblcp55cegb05"]
+
+[ext_resource type="Texture2D" uid="uid://cj2gkvhvbc6dl" path="res://Godot/Textures/world.200401.3x5400x2700.jpg" id="1_jueda"]
+
+[sub_resource type="Environment" id="Environment_glmhx"]
+background_mode = 1
+background_color = Color(0.008202022, 0.008202025, 0.008202025, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1e2ev"]
+albedo_texture = ExtResource("1_jueda")
+
+[sub_resource type="SphereMesh" id="SphereMesh_glmhx"]
+material = SubResource("StandardMaterial3D_1e2ev")
+radius = 100.0
+height = 200.0
+
+[node name="Main" type="Node3D" unique_id=1251557421]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=834170426]
+environment = SubResource("Environment_glmhx")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1257202243]
+mesh = SubResource("SphereMesh_glmhx")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=978163522]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 300)
+
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=1873544563]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 141.65605, 0)
